@@ -1,0 +1,17 @@
+
+@mixin floating($radius: 0px, $shadow: 0 20px 40px rgba(0,0,0,0.3), $border: none) {
+  border-radius: $radius;
+  box-shadow: $shadow;
+  border: $border;
+}
+
+
+@mixin grid($items: 4, $gap: 20px) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $gap;
+
+  & > * {
+    width: calc((100% / #{$items}) - (#{$gap} * (#{$items} - 1) / #{$items}));
+  }
+}

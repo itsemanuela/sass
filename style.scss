@@ -1,0 +1,81 @@
+
+@import 'reset';
+@import 'colori';
+@import 'font';
+@import 'spaziature';
+@import 'mixins';
+@import 'animazioni';
+@import 'btn';
+
+body {
+  font-family: $font-family-main;
+  background-color: #e0e0e0; 
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 5%;
+  background-color: $color-bg-hero;
+  color: $color-text;
+  @include fade-down("nav-anim", 0.6s, -20px, 0s);
+
+  ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+}
+
+
+.hero {
+  background-color: $color-bg-hero;
+  color: $color-text;
+  padding: 5% 5% 10% 5%;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+
+ 
+  &__text {
+    flex: 1;
+    @include fade-down("text-anim", 0.8s, -40px, 0.2s);
+    
+    h1 { @include title-big; }
+    p { 
+      margin-block: 2rem; 
+      font-size: $fs-md; 
+      max-width: 500px;
+      opacity: 0.8;
+    }
+  }
+
+  &__image {
+    flex: 1;
+    @include floating(30px, 0 30px 60px rgba(0,0,0,0.5), 2px solid rgba(255,255,255,0.2));
+    @include fade-down("img-anim", 1s, -50px, 0.4s);
+    
+    img { width: 100%; border-radius: inherit; }
+  }
+}
+
+
+.grid-container {
+  padding: 5rem 5%;
+  margin-top: 80px; 
+
+  .image-grid {
+    @include grid(4, 30px); 
+    
+    &__item {
+  
+      @include floating(20px, 0 10px 25px rgba(0,0,0,0.15));
+      background: white;
+      overflow: hidden;
+     
+      
+      img { width: 100%; height: auto; }
+    }
+  }
+}

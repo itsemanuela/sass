@@ -1,0 +1,27 @@
+$font-family-main: 'Inter', Arial, sans-serif;
+$fs-base: 16px;
+$fs-md: 1.2rem;
+$fs-lg: 2.5rem;
+$fs-xl: 4.5rem;
+
+@mixin title-big {
+  font-size: $fs-xl;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -2px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{ color:black;
+font-size: 30px;
+font-weight: bold;}
+
+ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+h1 {
+  color:purple;
+  font-weight: 800;
+}

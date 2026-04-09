@@ -1,0 +1,16 @@
+@mixin fade-down($name, $duration: 0.8s, $start-y: -30px, $delay: 4s) {
+  @keyframes #{$name} {
+    from {
+      opacity: 0;
+      transform: translateY($start-y);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  animation: #{$name} $duration ease-out forwards;
+  animation-delay: $delay;
+  opacity: 0; 
+}

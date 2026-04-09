@@ -1,0 +1,16 @@
+$spaces: (
+  "sm": 0.5rem,
+  "normal": 1rem,
+  "md": 2rem,
+  "lg": 4rem,
+  "xl": 6rem,
+  "xxl": 10rem
+);
+
+@each $name, $value in $spaces {
+  .padding-block-#{$name} { padding-block: $value; }
+  .padding-inline-#{$name} { padding-inline: $value; }
+  
+  .margin-block-#{$name} { margin-block: $value; }
+  .margin-inline-#{$name} { margin-inline: $value; }
+}
